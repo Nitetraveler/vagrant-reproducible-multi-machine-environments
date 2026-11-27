@@ -1,0 +1,75 @@
+========== 1. STOP BACKEND APP2 ==========
+==> app2: Stopping container...
+PASS: app2 intentionally stopped
+
+========== 2. VERIFY LOAD BALANCER FAILOVER ==========
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+true
+PASS: All four requests served by app1
+
+========== 3. RESTORE BACKEND APP2 ==========
+Bringing machine 'app2' up with 'docker' provider...
+==> app2: Creating and configuring docker networks...
+==> app2: Enabling network interfaces...
+==> app2: Starting container...
+==> app2: Waiting for machine to boot. This may take a few minutes...
+    app2: SSH address: 127.0.0.1:2202
+    app2: SSH username: vagrant
+    app2: SSH auth method: private key
+==> app2: Machine booted and ready!
+==> app2: Machine already provisioned. Run `vagrant provision` or use the `--provision`
+==> app2: flag to force provisioning. Provisioners marked to run always will still run.
+==> app2: Running provisioner: hosts (shell)...
+    app2: Running: inline script
+==> app2: Running provisioner: app (shell)...
+    app2: Running: /tmp/vagrant-shell20261127-54443-3ell4f.sh
+    app2: {"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+
+========== VERIFY ALWAYS PROVISIONERS ==========
+==> app2: Running provisioner: hosts (shell)...
+==> app2: Running provisioner: app (shell)...
+
+========== 4. VERIFY RECOVERED BACKEND ==========
+ok
+Waiting for nginx backend failure timeout...
+
+========== 5. VERIFY RESTORED LOAD BALANCING ==========
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+     10 app1
+     10 app2
+true
+PASS: Both backends restored
+
+========== 6. OFFICIAL TASK 4 VERIFICATION ==========
+app1=running
+app2=running
+lb=running
+2
+lb ok
+
+========== 7. VERIFY EXISTING WEB SERVER ==========
+ok
+
+========== TASK 4 ALL CHECKS PASSED ==========

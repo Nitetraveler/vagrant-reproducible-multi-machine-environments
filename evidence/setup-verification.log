@@ -1,0 +1,26 @@
+========== PIN VAGRANT PACKAGE ==========
+vagrant set on hold.
+
+========== PERSIST LAB ENVIRONMENT ==========
+
+========== VERIFY DOCKER ==========
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+4f55086f7dd0: Pulling fs layer
+4f55086f7dd0: Download complete
+4f55086f7dd0: Pull complete
+d5e71e642bf5: Download complete
+Digest: sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa
+Status: Downloaded newer image for hello-world:latest
+Hello from Docker!
+
+========== OFFICIAL SETUP VERIFICATION ==========
+Vagrant 2.4.3
+gdm3
+nice-dcv-server
+nice-dcv-web-viewer
+nice-xdcv
+vagrant
+ansible [core 2.17.7]
+/usr/bin/bsdtar
+PASS: Official environment setup complete

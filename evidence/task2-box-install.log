@@ -1,0 +1,16 @@
+========== ADD VERSIONED BOX ==========
+==> box: Loading metadata for box 'file:///home/ubuntu/vagrant-lab/boxes/catalog.json'
+==> box: Adding box 'devops/ubuntu2404' (v1.0.0) for provider: docker (amd64)
+    box: Unpacking necessary files from: file:///home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.0.0.box
+[KProgress: 0% (Rate: 0{/s, Estimated time remaining: --:--:--)[K    box: Calculating and comparing box checksum...
+==> box: Successfully added box 'devops/ubuntu2404' (v1.0.0) for 'docker (amd64)'!
+
+========== LIST INSTALLED BOXES ==========
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+
+========== VERIFY CATALOG URL ==========
+file:///home/ubuntu/vagrant-lab/boxes/catalog.json
+
+========== VERIFY INSTALLED VERSION ==========
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+PASS: Versioned box installed

@@ -1,0 +1,98 @@
+2026-11-27T18:28:49Z Starting rolling upgrade
+========== UPGRADE APP1 ==========
+==> app1: Running provisioner: app (ansible)...
+    app1: Running ansible-playbook...
+[WARNING]: Found both group and host with same name: lb
+
+PLAY [Deploy the lab app] ******************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app1]
+
+TASK [Create application directory] ********************************************
+ok: [app1]
+
+TASK [Install application code] ************************************************
+ok: [app1]
+
+TASK [Render environment file] *************************************************
+changed: [app1]
+
+TASK [Check whether the app is running] ****************************************
+ok: [app1]
+
+TASK [Stop the app because code or config changed] *****************************
+changed: [app1]
+
+TASK [Wait until the port is released] *****************************************
+ok: [app1]
+
+TASK [Start the app with the rendered environment] *****************************
+changed: [app1]
+
+TASK [Wait for the app port] ***************************************************
+ok: [app1]
+
+TASK [Health check] ************************************************************
+ok: [app1]
+
+TASK [Assert healthy] **********************************************************
+ok: [app1] => {
+    "changed": false,
+    "msg": "App on app1 is healthy"
+}
+
+PLAY RECAP *********************************************************************
+app1                       : ok=11   changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+{"node": "app1", "version": "3.0", "color": "blue", "path": "/"}
+PASS: app1 healthy on version 3.0
+========== UPGRADE APP2 ==========
+==> app2: Running provisioner: app (ansible)...
+    app2: Running ansible-playbook...
+[WARNING]: Found both group and host with same name: lb
+
+PLAY [Deploy the lab app] ******************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app2]
+
+TASK [Create application directory] ********************************************
+ok: [app2]
+
+TASK [Install application code] ************************************************
+ok: [app2]
+
+TASK [Render environment file] *************************************************
+changed: [app2]
+
+TASK [Check whether the app is running] ****************************************
+ok: [app2]
+
+TASK [Stop the app because code or config changed] *****************************
+changed: [app2]
+
+TASK [Wait until the port is released] *****************************************
+ok: [app2]
+
+TASK [Start the app with the rendered environment] *****************************
+changed: [app2]
+
+TASK [Wait for the app port] ***************************************************
+ok: [app2]
+
+TASK [Health check] ************************************************************
+ok: [app2]
+
+TASK [Assert healthy] **********************************************************
+ok: [app2] => {
+    "changed": false,
+    "msg": "App on app2 is healthy"
+}
+
+PLAY RECAP *********************************************************************
+app2                       : ok=11   changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+{"node": "app2", "version": "3.0", "color": "green", "path": "/"}
+PASS: app2 healthy on version 3.0
+2026-11-27T18:29:15Z Rolling upgrade complete

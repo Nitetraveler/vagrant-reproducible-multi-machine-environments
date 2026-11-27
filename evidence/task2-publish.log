@@ -1,0 +1,40 @@
+========== PUBLISH BOX 1.0.0 ==========
+>> Building image devops-lab/vagrant-ubuntu:1.0.0 (extra packages: none)
+sha256:897a6903e5b27409bdef08002cea3b77194ecbdd24f7a94ecbc1be56842cf7a8
+>> Assembling box contents in /home/ubuntu/vagrant-lab/boxes/build-1.0.0
+>> Box written: /home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.0.0.box
+>> Regenerating catalog.json
+catalog.json lists versions: 1.0.0
+
+========== INSPECT BOX CONTENTS ==========
+-rw-rw-r-- ubuntu/docker    23 2026-11-27 18:03 metadata.json
+-rw-rw-r-- ubuntu/docker   276 2026-11-27 18:03 Vagrantfile
+-rw------- ubuntu/docker   399 2026-11-27 18:03 vagrant_private_key
+
+========== INSPECT METADATA CATALOG ==========
+{
+  "name": "devops/ubuntu2404",
+  "description": "Internal Ubuntu 24.04 base box (docker provider)",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "file:///home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.0.0.box",
+          "checksum_type": "sha256",
+          "checksum": "d42d38985373e53dad148ac442ecd3d3e27201fb18233ccc9e07d4612a54a5ba",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    }
+  ]
+}
+
+========== VERIFY CATALOG CHECKSUM ==========
+PASS: Box SHA256 checksum verified
+
+========== VERIFY PROVIDER METADATA ==========
+true
+PASS: Box publication complete

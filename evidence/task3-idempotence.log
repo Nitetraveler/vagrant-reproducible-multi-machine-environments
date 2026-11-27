@@ -1,0 +1,12 @@
+========== SELECTIVE REPROVISIONING ==========
+==> default: Running provisioner: nginx-conf (file)...
+    default: provision/nginx-site.conf => /tmp/nginx-site.conf
+==> default: Running provisioner: bootstrap (shell)...
+    default: Running: /tmp/vagrant-shell20261127-43717-aakwfg.sh
+    default: nginx already installed - skipping package step
+    default: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    default: nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+========== VERIFY IDEMPOTENCE ==========
+    default: nginx already installed - skipping package step
+PASS: Idempotent provisioning verified

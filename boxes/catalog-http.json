@@ -1,0 +1,45 @@
+{
+  "name": "devops/ubuntu2404-http",
+  "description": "Internal Ubuntu 24.04 base box (docker provider)",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.0.0.box",
+          "checksum_type": "sha256",
+          "checksum": "d42d38985373e53dad148ac442ecd3d3e27201fb18233ccc9e07d4612a54a5ba",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.1.0.box",
+          "checksum_type": "sha256",
+          "checksum": "6e0198c0aab05a7008eee6a4a280ea18355f079b456cfe0153ac72802ce62575",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.2.0.box",
+          "checksum_type": "sha256",
+          "checksum": "7e0971e60974a04131839826d6a93ec81ff49fe08f34259ec1c3b559f54524ce",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    }
+  ]
+}

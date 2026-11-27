@@ -1,0 +1,24 @@
+========== START WEB MACHINE ==========
+Bringing machine 'default' up with 'docker' provider...
+==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
+==> default: flag to force provisioning. Provisioners marked to run always will still run.
+==> default: Running provisioner: start-nginx (shell)...
+    default: Running: inline script
+    default: 2026/11/27 18:05:42 [notice] 426#426: signal process started
+    default: nginx master running: pid 387
+
+========== VERIFY HEALTH ENDPOINT ==========
+ok
+
+========== VERIFY WEB CONTENT ==========
+<body><h1>Vagrant Lab Web</h1><p>Served from a synced folder.</p><script data-omni='1'>(function(){
+
+========== VERIFY PROVISIONER METADATA ==========
+host=web01
+owner=Ops Team
+box=devops/ubuntu2404 1.0.0
+provisioned=2026-11-27T18:05:26Z
+
+========== VERIFY CONTAINER ==========
+lab-web | Up 28 seconds | 127.0.0.1:2222->22/tcp, 127.0.0.1:8080->80/tcp
+PASS: Web server provisioned

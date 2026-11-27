@@ -1,0 +1,50 @@
+========== INITIALIZE BOX TEST ==========
+A `Vagrantfile` has been placed in this directory. You are now
+ready to `vagrant up` your first virtual environment! Please read
+the comments in the Vagrantfile as well as documentation on
+`vagrantup.com` for more information on using Vagrant.
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "devops/ubuntu2404"
+  config.vm.box_version = "1.0.0"
+end
+
+========== VALIDATE VAGRANTFILE ==========
+Vagrantfile validated successfully.
+
+========== START MACHINE FROM BOX ==========
+Bringing machine 'default' up with 'docker' provider...
+==> default: Creating and configuring docker networks...
+==> default: Creating the container...
+    default:   Name: boxtest_default_1795802624
+    default:  Image: devops-lab/vagrant-ubuntu:1.0.0
+    default: Volume: /home/ubuntu/vagrant-lab/boxtest:/vagrant
+    default:   Port: 127.0.0.1:2222:22
+    default:  
+    default: Container created: 5a8188880147dbde
+==> default: Enabling network interfaces...
+==> default: Starting container...
+==> default: Waiting for machine to boot. This may take a few minutes...
+    default: SSH address: 127.0.0.1:2222
+    default: SSH username: vagrant
+    default: SSH auth method: private key
+==> default: Machine booted and ready!
+
+========== VERIFY BOX RELEASE ==========
+devops/ubuntu2404 1.0.0
+
+========== VERIFY SSH AND SUDO ==========
+vagrant
+sudo-ok
+
+========== VERIFY MACHINE STATUS ==========
+Current machine states:
+
+default                   running (docker)
+
+The container is created and running. You can stop it using
+`vagrant halt`, see logs with `vagrant docker-logs`, and
+kill/destroy it with `vagrant destroy`.
+PASS: Box smoke test successful

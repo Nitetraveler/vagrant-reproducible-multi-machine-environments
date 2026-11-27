@@ -1,0 +1,17 @@
+Vagrant 2.4.3
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+ansible-playbook [core 2.17.7]
+  config file = None
+  configured module search path = ['/home/ubuntu/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/ubuntu/vagrant-lab/.venv/lib/python3.12/site-packages/ansible
+  ansible collection location = /home/ubuntu/.ansible/collections:/usr/share/ansible/collections
+  executable location = /home/ubuntu/vagrant-lab/.venv/bin/ansible-playbook
+  python version = 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (/home/ubuntu/vagrant-lab/.venv/bin/python)
+  jinja version = 3.1.6
+  libyaml = True
+Python 3.12.3
+git version 2.43.0
+jq-1.7
+gh version 2.45.0 (2025-07-18 Ubuntu 2.45.0-1ubuntu0.3)
+https://github.com/cli/cli/releases/tag/v2.45.0

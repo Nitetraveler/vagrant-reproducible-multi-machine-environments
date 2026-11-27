@@ -1,0 +1,91 @@
+========== SECOND ANSIBLE PROVISIONING RUN ==========
+==> app1: Running provisioner: app (ansible)...
+    app1: Running ansible-playbook...
+[WARNING]: Found both group and host with same name: lb
+
+PLAY [Deploy the lab app] ******************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app1]
+
+TASK [Create application directory] ********************************************
+ok: [app1]
+
+TASK [Install application code] ************************************************
+ok: [app1]
+
+TASK [Render environment file] *************************************************
+ok: [app1]
+
+TASK [Check whether the app is running] ****************************************
+ok: [app1]
+
+TASK [Stop the app because code or config changed] *****************************
+skipping: [app1]
+
+TASK [Wait until the port is released] *****************************************
+skipping: [app1]
+
+TASK [Start the app with the rendered environment] *****************************
+skipping: [app1]
+
+TASK [Wait for the app port] ***************************************************
+ok: [app1]
+
+TASK [Health check] ************************************************************
+ok: [app1]
+
+TASK [Assert healthy] **********************************************************
+ok: [app1] => {
+    "changed": false,
+    "msg": "App on app1 is healthy"
+}
+
+PLAY RECAP *********************************************************************
+app1                       : ok=8    changed=0    unreachable=0    failed=0    skipped=3    rescued=0    ignored=0   
+
+==> app2: Running provisioner: app (ansible)...
+    app2: Running ansible-playbook...
+[WARNING]: Found both group and host with same name: lb
+
+PLAY [Deploy the lab app] ******************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app2]
+
+TASK [Create application directory] ********************************************
+ok: [app2]
+
+TASK [Install application code] ************************************************
+ok: [app2]
+
+TASK [Render environment file] *************************************************
+ok: [app2]
+
+TASK [Check whether the app is running] ****************************************
+ok: [app2]
+
+TASK [Stop the app because code or config changed] *****************************
+skipping: [app2]
+
+TASK [Wait until the port is released] *****************************************
+skipping: [app2]
+
+TASK [Start the app with the rendered environment] *****************************
+skipping: [app2]
+
+TASK [Wait for the app port] ***************************************************
+ok: [app2]
+
+TASK [Health check] ************************************************************
+ok: [app2]
+
+TASK [Assert healthy] **********************************************************
+ok: [app2] => {
+    "changed": false,
+    "msg": "App on app2 is healthy"
+}
+
+PLAY RECAP *********************************************************************
+app2                       : ok=8    changed=0    unreachable=0    failed=0    skipped=3    rescued=0    ignored=0   
+

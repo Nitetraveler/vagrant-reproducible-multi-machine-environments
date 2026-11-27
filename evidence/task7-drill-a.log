@@ -1,0 +1,17 @@
+========== REPRODUCE CONFIGURATION FAILURE ==========
+There are errors in the configuration of this machine. Please fix
+the following errors and try again:
+
+vm:
+* The following settings shouldn't exist: netwrok
+* The hostname set for the VM 'default' should only contain letters, numbers,
+hyphens or dots. It cannot start with a hyphen or dot.
+* The host path of the shared folder is missing: content
+
+Expected failure exit code: 1
+
+========== REPAIR THREE CONFIGURATION FAULTS ==========
+
+========== VALIDATE REPAIRED CONFIGURATION ==========
+Vagrantfile validated successfully.
+PASS: Drill A completed

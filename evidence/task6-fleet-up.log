@@ -1,0 +1,89 @@
+========== START YAML-DRIVEN FLEET ==========
+Bringing machine 'tools' up with 'docker' provider...
+Bringing machine 'legacy' up with 'docker' provider...
+==> tools: Creating and configuring docker networks...
+==> legacy: Creating and configuring docker networks...
+==> tools: Fixed port collision for 22 => 2222. Now on port 2203.
+==> tools: Creating the container...
+    tools:   Name: fleet-tools
+    tools:  Image: devops-lab/vagrant-ubuntu:1.1.0
+    tools: Volume: /home/ubuntu/vagrant-lab/fleet:/vagrant
+    tools:   Port: 127.0.0.1:2203:22
+    tools:  
+    tools: Container created: fd24d5c1d24a2086
+==> tools: Enabling network interfaces...
+==> tools: Starting container...
+==> legacy: Fixed port collision for 22 => 2222. Now on port 2204.
+==> legacy: Creating the container...
+    legacy:   Name: fleet-legacy
+    legacy:  Image: devops-lab/vagrant-ubuntu:1.0.0
+    legacy: Volume: /home/ubuntu/vagrant-lab/fleet:/vagrant
+    legacy:   Port: 127.0.0.1:2204:22
+==> tools: Waiting for machine to boot. This may take a few minutes...
+    legacy:  
+    legacy: Container created: 62d558a67a56930c
+==> legacy: Enabling network interfaces...
+==> legacy: Starting container...
+    tools: SSH address: 127.0.0.1:2203
+    tools: SSH username: vagrant
+    tools: SSH auth method: private key
+==> legacy: Waiting for machine to boot. This may take a few minutes...
+    legacy: SSH address: 127.0.0.1:2204
+    legacy: SSH username: vagrant
+    legacy: SSH auth method: private key
+==> tools: Machine booted and ready!
+==> legacy: Machine booted and ready!
+==> tools: Running provisioner: role (shell)...
+    tools: Running: inline script
+==> tools: Running action triggers after up ...
+==> tools: Running trigger: record-up...
+==> tools: Recording successful boot in fleet-events.log
+==> tools: Running trigger: report-box...
+==> tools: Reporting box release from inside the guest
+==> legacy: Running provisioner: role (shell)...
+    tools: Running: inline script
+    tools: devops/ubuntu2404 1.1.0
+    legacy: Running: inline script
+==> legacy: Running action triggers after up ...
+==> legacy: Running trigger: record-up...
+==> legacy: Recording successful boot in fleet-events.log
+==> legacy: Running trigger: report-box...
+==> legacy: Reporting box release from inside the guest
+    legacy: Running: inline script
+    legacy: devops/ubuntu2404 1.0.0
+
+========== VERIFY MACHINE STATES ==========
+Current machine states:
+
+tools                     running (docker)
+legacy                    running (docker)
+scratch                   not created (docker)
+
+This environment represents multiple VMs. The VMs are all listed
+above with their current state. For more information about a specific
+VM, run `vagrant status NAME`.
+PASS: tools running
+PASS: legacy running
+PASS: Scratch excluded from autostart
+
+========== VERIFY TOOLS MACHINE ==========
+devops/ubuntu2404 1.1.0
+tooling
+jq-1.7
+/usr/bin/jq
+
+========== VERIFY LEGACY MACHINE ==========
+devops/ubuntu2404 1.0.0
+legacy-app
+
+========== VERIFY JQ ABSENT FROM LEGACY ==========
+bash: line 1: jq: command not found
+exit=127
+PASS: Legacy version pinning verified
+
+========== VERIFY HOST-SIDE TRIGGERS ==========
+2026-11-27T18:16:48Z up tools
+2026-11-27T18:16:49Z up legacy
+2026-11-27T18:16:48Z up tools
+2026-11-27T18:16:49Z up legacy
+PASS: Fleet deployment verified

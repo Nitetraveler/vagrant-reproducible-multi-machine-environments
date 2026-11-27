@@ -1,0 +1,36 @@
+== Setup
+PASS  Vagrant 2.4.x installed
+PASS  Docker usable without sudo
+PASS  Ansible in venv
+== Task 1
+PASS  Base image 1.0.0 built
+PASS  First machine cleaned up
+== Task 2 / Task 6 boxes
+PASS  Catalog lists 1.0.0 and 1.1.0
+PASS  Box 1.0.0 installed
+PASS  Box 1.1.0 installed
+== Task 3
+PASS  web machine running
+PASS  web /healthz returns ok
+PASS  web meta shows provisioner env
+== Task 4 / Task 5
+PASS  cluster app1 running
+PASS  cluster app2 running
+PASS  cluster lb running
+PASS  lb balances across 2 backends
+PASS  apps deployed by Ansible (v3.0)
+PASS  per-host color variables applied
+== Task 6
+PASS  fleet tools running
+PASS  fleet legacy running
+PASS  fleet scratch not autostarted
+PASS  tools runs box 1.1.0
+PASS  legacy runs box 1.0.0
+PASS  triggers wrote events log
+== Task 7
+PASS  troubleshoot Vagrantfile valid
+PASS  troubleshoot machine running
+PASS  troubleshoot serves content
+PASS  sshd restored as container CMD
+
+Result: 27 passed, 0 failed

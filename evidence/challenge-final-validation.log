@@ -1,0 +1,57 @@
+========== 1. VERIFY HTTP CATALOG ==========
+true
+PASS: HTTP catalog
+
+========== 2. VERIFY HTTP BOX INSTALLED ==========
+devops/ubuntu2404-http (docker, 1.2.0, (amd64))
+PASS: HTTP box installed
+
+========== 3. VERIFY HTTP METADATA URL ==========
+http://127.0.0.1:8200/catalog.json
+PASS: HTTP metadata URL
+
+========== 4. VERIFY NGINX BAKED INTO BOX ==========
+nginx version: nginx/1.24.0 (Ubuntu)
+devops/ubuntu2404 1.2.0
+PASS: Release 1.2.0
+
+========== 5. VERIFY READ-ONLY HTTP SERVER ==========
+true
+PASS: Read-only catalog mount
+
+========== 6. VERIFY APPLICATION VERSION 3.0 ==========
+true
+true
+PASS: Both application nodes upgraded
+
+========== 7. VERIFY ZERO-DOWNTIME EVIDENCE ==========
+    210 200
+Total requests: 210
+Successful requests: 210
+Failed requests: 0
+PASS: Zero-downtime evidence
+
+========== 8. VERIFY TIMELINE AND HISTORICAL EVIDENCE ==========
+PASS: app1 historical 2.0 and current 3.0 evidence
+PASS: app2 historical 2.0 and current 3.0 evidence
+PASS: 210 timestamped HTTP responses verified
+
+========== 9. VERIFY ROLLING UPGRADE ORDER ==========
+2026-11-27T18:28:49Z Starting rolling upgrade
+========== UPGRADE APP1 ==========
+PASS: app1 healthy on version 3.0
+========== UPGRADE APP2 ==========
+PASS: app2 healthy on version 3.0
+2026-11-27T18:29:15Z Rolling upgrade complete
+
+========== 10. VERIFY FINAL INFRASTRUCTURE ==========
+PASS: lab-web running
+PASS: lab-app1 running
+PASS: lab-app2 running
+PASS: lab-lb running
+PASS: fleet-tools running
+PASS: fleet-legacy running
+PASS: tshoot running
+PASS: lab-box-http running
+
+========== ALL CHALLENGE CHECKS PASSED ==========

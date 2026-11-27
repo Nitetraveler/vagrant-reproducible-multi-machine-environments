@@ -1,0 +1,58 @@
+========== EXPLICITLY START SCRATCH ==========
+Bringing machine 'scratch' up with 'docker' provider...
+==> scratch: Creating and configuring docker networks...
+==> scratch: Fixed port collision for 22 => 2222. Now on port 2205.
+==> scratch: Creating the container...
+    scratch:   Name: fleet-scratch
+    scratch:  Image: devops-lab/vagrant-ubuntu:1.1.0
+    scratch: Volume: /home/ubuntu/vagrant-lab/fleet:/vagrant
+    scratch:   Port: 127.0.0.1:2205:22
+    scratch:  
+    scratch: Container created: 2f471ea64ea6314d
+==> scratch: Enabling network interfaces...
+==> scratch: Starting container...
+==> scratch: Waiting for machine to boot. This may take a few minutes...
+    scratch: SSH address: 127.0.0.1:2205
+    scratch: SSH username: vagrant
+    scratch: SSH auth method: private key
+==> scratch: Machine booted and ready!
+==> scratch: Running provisioner: role (shell)...
+    scratch: Running: inline script
+==> scratch: Running action triggers after up ...
+==> scratch: Running trigger: record-up...
+==> scratch: Recording successful boot in fleet-events.log
+==> scratch: Running trigger: report-box...
+==> scratch: Reporting box release from inside the guest
+    scratch: Running: inline script
+    scratch: devops/ubuntu2404 1.1.0
+PASS: Manual startup successful
+devops/ubuntu2404 1.1.0
+scratch
+jq-1.7
+
+========== DESTROY SCRATCH ==========
+==> scratch: Running action triggers before destroy ...
+==> scratch: Running trigger: record-destroy...
+==> scratch: Stopping container...
+==> scratch: Deleting the container...
+
+========== VERIFY LIFECYCLE TRIGGERS ==========
+2026-11-27T18:17:30Z up scratch
+2026-11-27T18:17:39Z destroy scratch
+2026-11-27T18:17:30Z up scratch
+2026-11-27T18:17:39Z destroy scratch
+PASS: Scratch lifecycle verified
+
+========== PREVIEW BOX PRUNE ==========
+The following boxes will be kept...
+devops/ubuntu2404 (docker, 1.1.0)
+
+Checking for older boxes...
+Would remove devops/ubuntu2404 docker 1.0.0
+
+========== VERIFY BOTH BOXES PRESERVED ==========
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+devops/ubuntu2404 (docker, 1.1.0, (amd64))
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+devops/ubuntu2404 (docker, 1.1.0, (amd64))
+PASS: Both box versions preserved

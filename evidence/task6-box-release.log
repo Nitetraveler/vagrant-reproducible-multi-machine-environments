@@ -1,0 +1,73 @@
+========== PUBLISH BOX VERSION 1.1.0 ==========
+>> Building image devops-lab/vagrant-ubuntu:1.1.0 (extra packages: jq)
+sha256:d5b9b78030220e4c786669c1aed1aacad3518531c4821ed895eb4a8432340631
+>> Assembling box contents in /home/ubuntu/vagrant-lab/boxes/build-1.1.0
+>> Box written: /home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.1.0.box
+>> Regenerating catalog.json
+catalog.json lists versions: 1.0.0, 1.1.0
+
+========== VERIFY CATALOG ==========
+{
+  "name": "devops/ubuntu2404",
+  "description": "Internal Ubuntu 24.04 base box (docker provider)",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "file:///home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.0.0.box",
+          "checksum_type": "sha256",
+          "checksum": "d42d38985373e53dad148ac442ecd3d3e27201fb18233ccc9e07d4612a54a5ba",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "file:///home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.1.0.box",
+          "checksum_type": "sha256",
+          "checksum": "6e0198c0aab05a7008eee6a4a280ea18355f079b456cfe0153ac72802ce62575",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    }
+  ]
+}
+true
+
+========== VERIFY NEW BOX CHECKSUM ==========
+PASS: Box checksum verified
+
+========== VERIFY NEW IMAGE ==========
+devops/ubuntu2404 1.1.0
+jq-1.7
+
+========== DETECT OUTDATED BOX ==========
+* 'devops/ubuntu2404' for 'docker' is outdated! Current: 1.0.0. Latest: 1.1.0
+
+========== INSTALL UPDATED BOX ==========
+Checking for updates to 'devops/ubuntu2404'
+Latest installed version: 1.0.0
+Version constraints: > 1.0.0
+Provider: docker
+Architecture: "amd64"
+Updating 'devops/ubuntu2404' with provider 'docker' from version
+'1.0.0' to '1.1.0'...
+Loading metadata for box 'file:///home/ubuntu/vagrant-lab/boxes/catalog.json'
+Adding box 'devops/ubuntu2404' (v1.1.0) for provider: docker (amd64)
+Unpacking necessary files from: file:///home/ubuntu/vagrant-lab/boxes/devops-ubuntu2404-docker-1.1.0.box
+[KProgress: 0% (Rate: 0{/s, Estimated time remaining: --:--:--)[KCalculating and comparing box checksum...
+Successfully added box 'devops/ubuntu2404' (v1.1.0) for 'docker (amd64)'!
+
+========== VERIFY BOTH BOX VERSIONS ==========
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+devops/ubuntu2404 (docker, 1.1.0, (amd64))
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+devops/ubuntu2404 (docker, 1.1.0, (amd64))
+PASS: Both box versions installed

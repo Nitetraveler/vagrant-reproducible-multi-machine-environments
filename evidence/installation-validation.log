@@ -1,0 +1,39 @@
+========== FINAL TOOL VALIDATION ==========
+Vagrant 2.4.3
+ansible [core 2.17.7]
+  config file = None
+  configured module search path = ['/home/ubuntu/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/ubuntu/vagrant-lab/.venv/lib/python3.12/site-packages/ansible
+  ansible collection location = /home/ubuntu/.ansible/collections:/usr/share/ansible/collections
+  executable location = /home/ubuntu/vagrant-lab/.venv/bin/ansible
+  python version = 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (/home/ubuntu/vagrant-lab/.venv/bin/python)
+  jinja version = 3.1.6
+  libyaml = True
+Docker version 29.9.0, build f415da8
+bsdtar 3.7.2 - libarchive 3.7.2 zlib/1.3 liblzma/5.4.5 bz2lib/1.0.8 liblz4/1.9.4 libzstd/1.5.5 
+jq-1.7
+Python 3.12.3
+git version 2.43.0
+
+========== VERIFY NON-ROOT DOCKER ACCESS ==========
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+========== VERIFY VAGRANT ENVIRONMENT ==========
+docker
+1
+
+========== VERIFY WORKSPACE ==========
+total 44
+drwxrwxr-x 11 ubuntu ubuntu 4096 Nov 27 17:55 .
+drwxr-x--- 21 ubuntu ubuntu 4096 Nov 27 17:55 ..
+drwxrwxr-x  5 ubuntu ubuntu 4096 Nov 27 17:55 .venv
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 boxes
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 cluster
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:56 evidence
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 first
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 fleet
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 image
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 troubleshoot
+drwxrwxr-x  2 ubuntu ubuntu 4096 Nov 27 17:53 web
+
+========== ALL INSTALLATION CHECKS PASSED ==========

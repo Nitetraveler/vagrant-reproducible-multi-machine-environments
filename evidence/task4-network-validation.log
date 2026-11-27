@@ -1,0 +1,53 @@
+========== LOAD BALANCER HEALTH ==========
+lb ok
+
+========== ROUND-ROBIN REQUESTS ==========
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+
+========== VERIFY BOTH BACKENDS SERVE TRAFFIC ==========
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+PASS: Both backends received requests
+
+========== REQUEST DISTRIBUTION ==========
+      9 app1
+     11 app2
+
+========== VERIFY UPSTREAM HEADER ==========
+X-Upstream: 192.168.60.11:5000
+
+========== VERIFY PRIMARY MACHINE AND DNS ==========
+lb
+192.168.60.11   app1
+192.168.60.12   app2
+ok
+
+========== DIRECT PRIVATE NETWORK ACCESS ==========
+{"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+{"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+
+========== VERIFY BACKEND VERSIONS ==========
+true
+true
+PASS: Load balancing and private networking verified

@@ -1,0 +1,100 @@
+========== PULL OFFICIAL NGINX IMAGE ==========
+1.27-alpine: Pulling from library/nginx
+39c2ddfd6010: Pulling fs layer
+34a64644b756: Pulling fs layer
+d7e507024086: Pulling fs layer
+197eb75867ef: Pulling fs layer
+f18232174bc9: Pulling fs layer
+61ca4f733c80: Pulling fs layer
+81bd8ed7ec67: Pulling fs layer
+b464cfdf2a63: Pulling fs layer
+b464cfdf2a63: Download complete
+197eb75867ef: Download complete
+81bd8ed7ec67: Download complete
+34a64644b756: Download complete
+f18232174bc9: Download complete
+61ca4f733c80: Download complete
+d7e507024086: Download complete
+2a84448aca9c: Download complete
+9261b9aff737: Download complete
+f18232174bc9: Pull complete
+39c2ddfd6010: Download complete
+61ca4f733c80: Pull complete
+b464cfdf2a63: Pull complete
+d7e507024086: Pull complete
+197eb75867ef: Pull complete
+81bd8ed7ec67: Pull complete
+34a64644b756: Pull complete
+39c2ddfd6010: Pull complete
+Digest: sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+Status: Downloaded newer image for nginx:1.27-alpine
+docker.io/library/nginx:1.27-alpine
+
+========== START HTTP CATALOG SERVER ==========
+5a2df666c9289694260fd09628e5a976698ed4aa09c60404f2c625ee100ad870
+
+========== VERIFY HTTP CATALOG ==========
+{
+  "name": "devops/ubuntu2404-http",
+  "description": "Internal Ubuntu 24.04 base box (docker provider)",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.0.0.box",
+          "checksum_type": "sha256",
+          "checksum": "d42d38985373e53dad148ac442ecd3d3e27201fb18233ccc9e07d4612a54a5ba",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.1.0.box",
+          "checksum_type": "sha256",
+          "checksum": "6e0198c0aab05a7008eee6a4a280ea18355f079b456cfe0153ac72802ce62575",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "providers": [
+        {
+          "name": "docker",
+          "url": "http://127.0.0.1:8200/devops-ubuntu2404-docker-1.2.0.box",
+          "checksum_type": "sha256",
+          "checksum": "7e0971e60974a04131839826d6a93ec81ff49fe08f34259ec1c3b559f54524ce",
+          "architecture": "amd64",
+          "default_architecture": true
+        }
+      ]
+    }
+  ]
+}
+
+========== VERIFY HTTP BOX DOWNLOAD ==========
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Fri, 27 Nov 2026 18:27:05 GMT
+Content-Type: application/octet-stream
+Content-Length: 624
+Last-Modified: Fri, 27 Nov 2026 18:26:53 GMT
+Connection: keep-alive
+ETag: "6b09cb6d-270"
+Accept-Ranges: bytes
+
+
+========== VERIFY READ-ONLY MOUNT ==========
+true
+
+========== VERIFY PRIVATE KEY PATH BLOCKED ==========
+PASS: Private key directory inaccessible
+PASS: HTTP catalog server verified

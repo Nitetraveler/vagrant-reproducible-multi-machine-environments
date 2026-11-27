@@ -1,0 +1,96 @@
+========== START THREE-NODE CLUSTER ==========
+Bringing machine 'app1' up with 'docker' provider...
+Bringing machine 'app2' up with 'docker' provider...
+Bringing machine 'lb' up with 'docker' provider...
+==> app1: Creating and configuring docker networks...
+==> lb: Creating and configuring docker networks...
+==> app1: Fixed port collision for 22 => 2222. Now on port 2200.
+==> app1: Creating the container...
+    app1:   Name: lab-app1
+    app1:  Image: devops-lab/vagrant-ubuntu:1.0.0
+    app1: Volume: /home/ubuntu/vagrant-lab/cluster:/vagrant
+    app1:   Port: 127.0.0.1:2200:22
+==> app2: Creating and configuring docker networks...
+    app1:  
+    app1: Container created: f2f53c8fc651e790
+==> app1: Enabling network interfaces...
+==> lb: Fixed port collision for 22 => 2222. Now on port 2201.
+==> lb: Creating the container...
+    lb:   Name: lab-lb
+    lb:  Image: devops-lab/vagrant-ubuntu:1.0.0
+    lb: Volume: /home/ubuntu/vagrant-lab/cluster:/vagrant
+    lb:   Port: 127.0.0.1:8090:80
+    lb:   Port: 127.0.0.1:2201:22
+==> app1: Starting container...
+    lb:  
+    lb: Container created: dbe4a958397fafc5
+==> app1: Waiting for machine to boot. This may take a few minutes...
+==> lb: Enabling network interfaces...
+==> app2: Fixed port collision for 22 => 2222. Now on port 2202.
+==> app2: Creating the container...
+    app2:   Name: lab-app2
+    app2:  Image: devops-lab/vagrant-ubuntu:1.0.0
+    app2: Volume: /home/ubuntu/vagrant-lab/cluster:/vagrant
+    app2:   Port: 127.0.0.1:2202:22
+==> lb: Starting container...
+    app1: SSH address: 127.0.0.1:2200
+    app1: SSH username: vagrant
+    app1: SSH auth method: private key
+    app2:  
+    app2: Container created: 2a356465d7f72f18
+==> lb: Waiting for machine to boot. This may take a few minutes...
+==> app2: Enabling network interfaces...
+==> app2: Starting container...
+    lb: SSH address: 127.0.0.1:2201
+    lb: SSH username: vagrant
+    lb: SSH auth method: private key
+==> app1: Machine booted and ready!
+==> app2: Waiting for machine to boot. This may take a few minutes...
+    app2: SSH address: 127.0.0.1:2202
+    app2: SSH username: vagrant
+    app2: SSH auth method: private key
+==> app2: Machine booted and ready!
+==> lb: Machine booted and ready!
+==> app1: Running provisioner: hosts (shell)...
+    app1: Running: inline script
+==> app1: Running provisioner: app (shell)...
+==> app2: Running provisioner: hosts (shell)...
+==> lb: Running provisioner: hosts (shell)...
+    app1: Running: /tmp/vagrant-shell20261127-47600-y2r6hb.sh
+    app2: Running: inline script
+    lb: Running: inline script
+==> app2: Running provisioner: app (shell)...
+==> lb: Running provisioner: lb (shell)...
+    app2: Running: /tmp/vagrant-shell20261127-47600-bed15v.sh
+    lb: Running: /tmp/vagrant-shell20261127-47600-bu8cky.sh
+    app1: {"node": "app1", "version": "1.0", "color": "none", "path": "/"}
+    app2: {"node": "app2", "version": "1.0", "color": "none", "path": "/"}
+    lb: debconf: delaying package configuration, since apt-utils is not installed
+    lb: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    lb: nginx: configuration file /etc/nginx/nginx.conf test is successful
+    lb: lb backends: 192.168.60.11 192.168.60.12
+
+========== VERIFY MACHINE STATES ==========
+Current machine states:
+
+app1                      running (docker)
+app2                      running (docker)
+lb                        running (docker)
+
+This environment represents multiple VMs. The VMs are all listed
+above with their current state. For more information about a specific
+VM, run `vagrant status NAME`.
+PASS: app1 running
+PASS: app2 running
+PASS: lb running
+
+========== VERIFY PRIVATE NETWORK ==========
+vagrant_network_192.168.60.0/24
+
+========== VERIFY ALL CONTAINERS ==========
+NAMES      STATUS          PORTS
+lab-app2   Up 26 seconds   127.0.0.1:2202->22/tcp
+lab-lb     Up 27 seconds   127.0.0.1:2201->22/tcp, 127.0.0.1:8090->80/tcp
+lab-app1   Up 29 seconds   127.0.0.1:2200->22/tcp
+lab-web    Up 3 minutes    127.0.0.1:2222->22/tcp, 127.0.0.1:8080->80/tcp
+PASS: Three-node cluster deployed

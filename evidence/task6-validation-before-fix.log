@@ -1,0 +1,6 @@
+========== 1. FLEET MACHINE STATES ==========
+tools=running
+legacy=running
+scratch=not_created
+
+========== 2. VERIFY TOOLS BOX RELEASE ==========

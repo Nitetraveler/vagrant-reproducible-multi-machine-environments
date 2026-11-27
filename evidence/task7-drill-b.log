@@ -1,0 +1,37 @@
+========== VERIFY EXISTING PORT OCCUPANCY ==========
+22/tcp -> 127.0.0.1:2222
+80/tcp -> 127.0.0.1:8080
+ok
+
+========== REPRODUCE PORT COLLISION ==========
+Bringing machine 'default' up with 'docker' provider...
+==> default: Creating and configuring docker networks...
+Vagrant cannot forward the specified ports on this VM, since they
+would collide with some other application that is already listening
+on these ports. The forwarded port to 8080 is already in use
+on the host machine.
+
+To fix this, modify your current project's Vagrantfile to use another
+port. Example, where '1234' would be replaced by a unique host port:
+
+  config.vm.network :forwarded_port, guest: 80, host: 1234
+
+Sometimes, Vagrant will attempt to auto-correct this for you. In this
+case, Vagrant was unable to. This is usually because the guest machine
+is in a state which doesn't allow modifying port forwarding. You could
+try 'vagrant reload' (equivalent of running a halt followed by an up)
+so vagrant can attempt to auto-correct this upon booting. Be warned
+that any unsaved work might be lost.
+Expected failure exit code: 1
+on these ports. The forwarded port to 8080 is already in use
+
+========== REPAIR FORWARDED PORT ==========
+  config.vm.network "forwarded_port", guest: 80, host: 8095, host_ip: "127.0.0.1"
+Vagrantfile validated successfully.
+
+========== REMOVE PARTIALLY CREATED TSHOOT MACHINE ==========
+==> default: Deleting the container...
+
+========== VERIFY EXISTING WEB SERVER ==========
+ok
+PASS: Drill B port configuration repaired

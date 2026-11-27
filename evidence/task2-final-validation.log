@@ -1,0 +1,12 @@
+========== OFFICIAL BOX VERIFICATION ==========
+1
+devops/ubuntu2404 1.0.0
+
+========== DESTROY TEMPORARY BOX TEST ==========
+==> default: Stopping container...
+==> default: Deleting the container...
+
+========== VERIFY BOX PRESERVED ==========
+devops/ubuntu2404 (docker, 1.0.0, (amd64))
+
+========== TASK 2 ALL CHECKS PASSED ==========

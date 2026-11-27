@@ -1,0 +1,27 @@
+========== HALT WEB MACHINE ==========
+==> default: Stopping container...
+
+========== RESTART WEB MACHINE ==========
+Bringing machine 'default' up with 'docker' provider...
+==> default: Creating and configuring docker networks...
+==> default: Enabling network interfaces...
+==> default: Starting container...
+==> default: Waiting for machine to boot. This may take a few minutes...
+    default: SSH address: 127.0.0.1:2222
+    default: SSH username: vagrant
+    default: SSH auth method: private key
+==> default: Machine booted and ready!
+==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
+==> default: flag to force provisioning. Provisioners marked to run always will still run.
+==> default: Running provisioner: start-nginx (shell)...
+    default: Running: inline script
+    default: nginx master running: pid 131
+
+========== VERIFY ALWAYS PROVISIONER ==========
+==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
+==> default: Running provisioner: start-nginx (shell)...
+    default: nginx master running: pid 131
+
+========== VERIFY HTTP AFTER RESTART ==========
+ok
+PASS: Automatic nginx startup verified

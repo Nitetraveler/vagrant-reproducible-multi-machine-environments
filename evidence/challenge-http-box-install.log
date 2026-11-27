@@ -1,0 +1,17 @@
+========== INSTALL BOX FROM HTTP CATALOG ==========
+==> box: Loading metadata for box 'http://127.0.0.1:8200/catalog.json'
+==> box: Adding box 'devops/ubuntu2404-http' (v1.2.0) for provider: docker (amd64)
+    box: Downloading: http://127.0.0.1:8200/devops-ubuntu2404-docker-1.2.0.box
+[KProgress: 0% (Rate: 0*/s, Estimated time remaining: --:--:--)[K    box: Calculating and comparing box checksum...
+==> box: Successfully added box 'devops/ubuntu2404-http' (v1.2.0) for 'docker (amd64)'!
+
+========== VERIFY INSTALLED BOXES ==========
+devops/ubuntu2404      (docker, 1.0.0, (amd64))
+devops/ubuntu2404      (docker, 1.1.0, (amd64))
+devops/ubuntu2404-http (docker, 1.2.0, (amd64))
+devops/ubuntu2404-http (docker, 1.2.0, (amd64))
+
+========== VERIFY HTTP METADATA URL ==========
+http://127.0.0.1:8200/catalog.jsonhttp://127.0.0.1:8200/catalog.json
+
+PASS: HTTP box installation verified

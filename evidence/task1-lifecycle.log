@@ -1,0 +1,51 @@
+========== 1. HALT FIRST MACHINE ==========
+==> default: Stopping container...
+default                   stopped (docker)
+PASS: Machine stopped
+
+========== 2. RESTART FIRST MACHINE ==========
+Bringing machine 'default' up with 'docker' provider...
+==> default: Creating and configuring docker networks...
+==> default: Enabling network interfaces...
+==> default: Starting container...
+==> default: Waiting for machine to boot. This may take a few minutes...
+    default: SSH address: 127.0.0.1:2222
+    default: SSH username: vagrant
+    default: SSH auth method: private key
+==> default: Machine booted and ready!
+==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
+==> default: flag to force provisioning. Provisioners marked to run always will still run.
+vagrant
+PASS: Machine restarted successfully
+
+========== 3. GLOBAL VAGRANT STATUS ==========
+id       name    provider state   directory                           
+----------------------------------------------------------------------
+6ab52e4  default docker running /home/ubuntu/vagrant-lab/first      
+ 
+The above shows information about all known Vagrant environments
+on this machine. This data is cached and may not be completely
+up-to-date (use "vagrant global-status --prune" to prune invalid
+entries). To interact with any of the machines, you can go to that
+directory and run Vagrant, or you can use the ID directly with
+Vagrant commands from any directory. For example:
+"vagrant destroy 1a2b3c4d"
+
+========== 4. DESTROY FIRST MACHINE ==========
+==> default: Stopping container...
+==> default: Deleting the container...
+default                   not created (docker)
+default provider will be shown. So if a provider is not listed,
+
+========== 5. OFFICIAL TASK 1 VERIFICATION ==========
+default not_created
+Remaining lab-first containers: 0
+
+========== 6. VERIFY BASE IMAGE PRESERVED ==========
+[/usr/sbin/sshd -D -e]
+
+========== 7. VERIFY SSH KEY PERMISSIONS ==========
+600 ../image/vagrant_lab_key
+644 ../image/vagrant_lab_key.pub
+
+========== TASK 1 ALL CHECKS PASSED ==========

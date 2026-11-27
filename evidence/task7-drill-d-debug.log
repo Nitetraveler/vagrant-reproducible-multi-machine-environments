@@ -1,0 +1,242 @@
+ INFO global: Vagrant version: 2.4.3
+ INFO global: Ruby version: 3.3.6
+ INFO global: RubyGems version: 3.5.22
+ INFO global: VAGRANT_LOG="info"
+ INFO global: VAGRANT_DEFAULT_PROVIDER="docker"
+ INFO global: VAGRANT_CHECKPOINT_DISABLE="1"
+ INFO global: VAGRANT_INSTALLER_EMBEDDED_DIR="/opt/vagrant/embedded"
+ INFO global: VAGRANT_INSTALLER_VERSION="2"
+ INFO global: VAGRANT_INSTALLER_ENV="1"
+ INFO global: VAGRANT_EXECUTABLE="/opt/vagrant/embedded/gems/gems/vagrant-2.4.3/bin/vagrant"
+ WARN global: resolv replacement has not been enabled!
+ INFO manager: Registered plugin: Windows guest.
+ INFO manager: Registered plugin: CentOS guest
+ INFO manager: Registered plugin: FreeBSD guest
+ INFO manager: Registered plugin: Atomic Host guest
+ INFO manager: Registered plugin: OpenWrt guest
+ INFO manager: Registered plugin: NixOS guest
+ INFO manager: Registered plugin: VMware Photon guest
+ INFO manager: Registered plugin: DragonFly BSD guest
+ INFO manager: Registered plugin: Debian guest
+ INFO manager: Registered plugin: Alma guest
+ INFO manager: Registered plugin: Red Hat Enterprise Linux guest
+ INFO manager: Registered plugin: Mint guest
+ INFO manager: Registered plugin: Alpine guest
+ INFO manager: Registered plugin: Ubuntu guest
+ INFO manager: Registered plugin: BSD-based guest
+ INFO manager: Registered plugin: OmniOS guest.
+ INFO manager: Registered plugin: Amazon Linux guest
+ INFO manager: Registered plugin: ALT Platform guest
+ INFO manager: Registered plugin: Slackware guest
+ INFO manager: Registered plugin: Arch guest
+ INFO manager: Registered plugin: Linux guest.
+ INFO manager: Registered plugin: Fedora guest
+ INFO manager: Registered plugin: CoreOS guest
+ INFO manager: Registered plugin: Darwin guest
+ INFO manager: Registered plugin: Solaris 11 guest.
+ INFO manager: Registered plugin: ESXi guest.
+ INFO manager: Registered plugin: OpenBSD guest
+ INFO manager: Registered plugin: Solaris guest.
+ INFO manager: Registered plugin: Rocky guest
+ INFO manager: Registered plugin: PLD Linux guest
+ INFO manager: Registered plugin: SUSE guest
+ INFO manager: Registered plugin: TinyCore Linux guest.
+ INFO manager: Registered plugin: SmartOS guest.
+ INFO manager: Registered plugin: Funtoo guest
+ INFO manager: Registered plugin: Haiku guest
+ INFO manager: Registered plugin: NetBSD guest
+ INFO manager: Registered plugin: Elementary guest
+ INFO manager: Registered plugin: Gentoo guest
+ INFO manager: Registered plugin: Trisquel guest
+ INFO manager: Registered plugin: Kali guest
+ INFO manager: Registered plugin: local-exec
+ INFO manager: Registered plugin: ftp
+ INFO manager: Registered plugin: atlas
+ INFO manager: Registered plugin: noop
+ INFO manager: Registered plugin: heroku
+ INFO manager: Registered plugin: VirtualBox provider
+ INFO manager: Registered plugin: Hyper-V provider
+ INFO manager: Registered plugin: docker-provider
+ INFO manager: Registered plugin: Windows host
+ INFO manager: Registered plugin: FreeBSD host
+ INFO manager: Registered plugin: Red Hat Enterprise Linux host
+ INFO manager: Registered plugin: BSD host
+ INFO manager: Registered plugin: ALT Platform host
+ INFO manager: Registered plugin: Slackware host
+ INFO manager: Registered plugin: Arch host
+ INFO manager: Registered plugin: Linux host
+ INFO manager: Registered plugin: Mac OS X host
+ INFO manager: Registered plugin: Void host
+ INFO manager: Registered plugin: SUSE host
+ INFO manager: Registered plugin: null host
+ INFO manager: Registered plugin: Gentoo host
+ INFO manager: Registered plugin: kernel
+ INFO manager: Registered plugin: SMB synced folders
+ INFO manager: Registered plugin: NFS synced folders
+ INFO manager: Registered plugin: RSync synced folders
+ INFO manager: Registered plugin: kernel
+ INFO manager: Registered plugin: winrm communicator
+ INFO manager: Registered plugin: ssh communicator
+ INFO manager: Registered plugin: windows ssh communicator
+ INFO manager: Registered plugin: container
+ INFO manager: Registered plugin: puppet
+ INFO manager: Registered plugin: ansible
+ INFO manager: Registered plugin: shell
+ INFO manager: Registered plugin: salt
+ INFO manager: Registered plugin: podman
+ INFO manager: Registered plugin: chef
+ INFO manager: Registered plugin: CFEngine Provisioner
+ INFO manager: Registered plugin: docker
+ INFO manager: Registered plugin: file
+ INFO manager: Registered plugin: autocomplete command
+ INFO manager: Registered plugin: vagrant-cloud
+ INFO manager: Registered plugin: up command
+ INFO manager: Registered plugin: version command
+ INFO manager: Registered plugin: box command
+ INFO manager: Registered plugin: destroy command
+ INFO manager: Registered plugin: winrm command
+ INFO manager: Registered plugin: cap command
+ INFO manager: Registered plugin: start Vagrant server
+ INFO manager: Registered plugin: validate command
+ INFO manager: Registered plugin: ssh command
+ INFO manager: Registered plugin: winrm-config command
+ INFO manager: Registered plugin: vagrant-login
+ INFO manager: Registered plugin: reload command
+ INFO manager: Registered plugin: plugin command
+ INFO manager: Registered plugin: provision command
+ INFO manager: Registered plugin: rdp command
+ INFO manager: Registered plugin: snapshot command
+ INFO manager: Registered plugin: port command
+ INFO manager: Registered plugin: global-status command
+ INFO manager: Registered plugin: ssh-config command
+ INFO manager: Registered plugin: init command
+ INFO manager: Registered plugin: powershell command
+ INFO manager: Registered plugin: upload command
+ INFO manager: Registered plugin: resume command
+ INFO manager: Registered plugin: push command
+ INFO manager: Registered plugin: suspend command
+ INFO manager: Registered plugin: list-commands command
+ INFO manager: Registered plugin: halt command
+ INFO manager: Registered plugin: provider command
+ INFO manager: Registered plugin: help command
+ INFO manager: Registered plugin: package command
+ INFO manager: Registered plugin: status command
+ INFO vagrant: `vagrant` invoked: ["status"]
+ INFO environment: Environment initialized (#<Vagrant::Environment:0x000075e2c229f520>)
+ INFO environment:   - cwd: /home/ubuntu/vagrant-lab/troubleshoot
+ INFO environment: Home path: /home/ubuntu/.vagrant.d
+ INFO environment: Local data path: /home/ubuntu/vagrant-lab/troubleshoot/.vagrant
+ INFO manager: Plugins:
+ INFO manager: Loading plugins...
+ INFO manager: Plugins:
+ INFO manager: Loading plugins...
+ INFO loader: Set :root = ["#<Pathname:/home/ubuntu/vagrant-lab/troubleshoot/Vagrantfile>"]
+ INFO loader: Loading configuration in order: [:home, :root]
+ INFO vmconfig: config class lookup for provider :docker gave us base class: VagrantPlugins::DockerProvider::Config
+ INFO loader: Set "860_machine_default" = []
+ INFO loader: Loading configuration in order: [:home, :root, "860_machine_default"]
+ INFO vmconfig: config class lookup for provider :docker gave us base class: VagrantPlugins::DockerProvider::Config
+ INFO box_collection: Box found: devops/ubuntu2404 (docker)
+ INFO environment: Running hook: authenticate_box_url
+ INFO host: Autodetecting host type for [#<Vagrant::Environment: /home/ubuntu/vagrant-lab/troubleshoot>]
+ INFO host: Detected: linux!
+ INFO runner: Running action: authenticate_box_url #<Vagrant::Action::Builder:0x000075e2c1e39cd8>
+ INFO warden: Calling IN action: #<VagrantPlugins::CloudCommand::AddAuthentication:0x000075e2c1bf9b30>
+ WARN authenticate-box-url: Authentication token not found as GET parameter.
+ INFO warden: Calling OUT action: #<VagrantPlugins::CloudCommand::AddAuthentication:0x000075e2c1bf9b30>
+ INFO loader: Set :"960_devops/ubuntu2404_docker" = ["#<Pathname:/home/ubuntu/.vagrant.d/boxes/devops-VAGRANTSLASH-ubuntu2404/1.1.0/amd64/docker/Vagrantfile>"]
+ INFO loader: Loading configuration in order: [:"960_devops/ubuntu2404_docker", :home, :root, "860_machine_default"]
+ INFO vmconfig: config class lookup for provider :docker gave us base class: VagrantPlugins::DockerProvider::Config
+ INFO environment: Running hook: environment_plugins_loaded
+ INFO runner: Running action: environment_plugins_loaded #<Vagrant::Action::Builder:0x000075e2c227f658>
+ INFO environment: Running hook: environment_load
+ INFO runner: Running action: environment_load #<Vagrant::Action::Builder:0x000075e2c1ee9048>
+ INFO cli: CLI: [] "status" []
+ INFO command: getting active machines
+ INFO command: Active machine found with name default. Using provider: docker
+ INFO environment: Getting machine: default (docker)
+ INFO environment: Uncached load of machine.
+ INFO subprocess: Starting process: ["/usr/bin/docker", "version"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO loader: Set "860_machine_default" = []
+ INFO loader: Loading configuration in order: [:home, :root, "860_machine_default"]
+ WARN loader: Unknown config sources: [:"960_devops/ubuntu2404_docker"]
+ INFO vmconfig: config class lookup for provider :docker gave us base class: VagrantPlugins::DockerProvider::Config
+ INFO box_collection: Box found: devops/ubuntu2404 (docker)
+ INFO environment: Running hook: authenticate_box_url
+ INFO runner: Running action: authenticate_box_url #<Vagrant::Action::Builder:0x000075e2c2304d58>
+ INFO warden: Calling IN action: #<VagrantPlugins::CloudCommand::AddAuthentication:0x000075e2c1ec2010>
+ WARN authenticate-box-url: Authentication token not found as GET parameter.
+ INFO warden: Calling OUT action: #<VagrantPlugins::CloudCommand::AddAuthentication:0x000075e2c1ec2010>
+ INFO loader: Set :"960_devops/ubuntu2404_docker" = ["#<Pathname:/home/ubuntu/.vagrant.d/boxes/devops-VAGRANTSLASH-ubuntu2404/1.1.0/amd64/docker/Vagrantfile>"]
+ INFO loader: Loading configuration in order: [:"960_devops/ubuntu2404_docker", :home, :root, "860_machine_default"]
+ INFO vmconfig: config class lookup for provider :docker gave us base class: VagrantPlugins::DockerProvider::Config
+ INFO vmconfig: looking up provider config for: :docker
+ INFO vmconfig: provider config value that was stored: #<VagrantPlugins::DockerProvider::Config:0x000075e2de2ba160 @build_args=[], @build_dir=nil, @git_repo=nil, @cmd=["sleep", "infinity"], @compose=false, @compose_configuration={}, @create_args=[], @dockerfile=nil, @env={}, @expose=[], @force_host_vm=false, @has_ssh=true, @host_vm_build_dir_options=nil, @image="devops-lab/vagrant-ubuntu:1.1.0", @name="tshoot", @links=[], @pull=false, @ports=[], @privileged=false, @remains_running=true, @stop_timeout=1, @volumes=[], @vagrant_machine=nil, @vagrant_vagrantfile=nil, @auth_server=nil, @email="", @username="", @password="", @__invalid_methods=#<Set: {}>>
+ INFO machine: Initializing machine: default
+ INFO machine:   - Provider: VagrantPlugins::DockerProvider::Provider
+ INFO machine:   - Box: #<Vagrant::Box:0x000075e2c1f40c80>
+ INFO machine:   - Data dir: /home/ubuntu/vagrant-lab/troubleshoot/.vagrant/machines/default/docker
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO interface: Machine: metadata ["provider", :docker, {:target=>:default}]
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO command: With machine: default (#<VagrantPlugins::DockerProvider::Provider:0x000075e2c1eed350 @logger=#<Log4r::Logger:0x000075e2c23908d0 @fullname="vagrant::provider::docker", @outputters=[], @additive=true, @name="docker", @path="vagrant::provider", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @machine=#<Vagrant::Machine: default (VagrantPlugins::DockerProvider::Provider)>, @cap_logger=#<Log4r::Logger:0x000075e2c1f0cae8 @fullname="vagrant::capability_host::vagrantplugins::dockerprovider::provider", @outputters=[], @additive=true, @name="provider", @path="vagrant::capability_host::vagrantplugins::dockerprovider", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @cap_host_chain=[[:docker, #<#<Class:0x000075e2c22966a0>:0x000075e2c227ab80>]], @cap_args=[#<Vagrant::Machine: default (VagrantPlugins::DockerProvider::Provider)>], @cap_caps={:virtualbox=>#<Vagrant::Registry:0x000075e2c1f77898 @items={:forwarded_ports=>#<Proc:0x000075e2c23a7ee0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:30>, :nic_mac_addresses=>#<Proc:0x000075e2c23a7eb8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:35>, :public_address=>#<Proc:0x000075e2c23a7e90 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:40>, :configure_disks=>#<Proc:0x000075e2c23a7e68 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:45>, :cleanup_disks=>#<Proc:0x000075e2c23a7e40 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:50>, :validate_disk_ext=>#<Proc:0x000075e2c23a7e18 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:55>, :default_disk_exts=>#<Proc:0x000075e2c23a7df0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:60>, :set_default_disk_ext=>#<Proc:0x000075e2c23a7dc8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:65>, :snapshot_list=>#<Proc:0x000075e2c23a7da0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:70>}, @results_cache={}>, :hyperv=>#<Vagrant::Registry:0x000075e2c1f77848 @items={:public_address=>#<Proc:0x000075e2c23a4880 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:28>, :snapshot_list=>#<Proc:0x000075e2c23a4808 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:33>, :configure_disks=>#<Proc:0x000075e2c23a47e0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:38>, :cleanup_disks=>#<Proc:0x000075e2c23a47b8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:43>, :validate_disk_ext=>#<Proc:0x000075e2c23a4790 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:48>, :default_disk_exts=>#<Proc:0x000075e2c23a4768 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:53>, :set_default_disk_ext=>#<Proc:0x000075e2c23a4740 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:58>}, @results_cache={}>, :docker=>#<Vagrant::Registry:0x000075e2c1f777f8 @items={:public_address=>#<Proc:0x000075e2c23a1108 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:63>, :proxy_machine=>#<Proc:0x000075e2c23a1040 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:68>, :has_communicator=>#<Proc:0x000075e2c23a0fc8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:73>}, @results_cache={}>}, @driver=#<VagrantPlugins::DockerProvider::Driver:0x000075e2c227a798 @logger=#<Log4r::Logger:0x000075e2c1f091b8 @fullname="vagrant::docker::driver", @outputters=[], @additive=true, @name="driver", @path="vagrant::docker", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @executor=#<VagrantPlugins::DockerProvider::Executor::Local:0x000075e2ddad7330>>>)
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO command: getting active machines
+ INFO command: Active machine found with name default. Using provider: docker
+ INFO environment: Getting machine: default (docker)
+ INFO environment: Returning cached machine: default (docker)
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO command: With machine: default (#<VagrantPlugins::DockerProvider::Provider:0x000075e2c1eed350 @logger=#<Log4r::Logger:0x000075e2c23908d0 @fullname="vagrant::provider::docker", @outputters=[], @additive=true, @name="docker", @path="vagrant::provider", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @machine=#<Vagrant::Machine: default (VagrantPlugins::DockerProvider::Provider)>, @cap_logger=#<Log4r::Logger:0x000075e2c1f0cae8 @fullname="vagrant::capability_host::vagrantplugins::dockerprovider::provider", @outputters=[], @additive=true, @name="provider", @path="vagrant::capability_host::vagrantplugins::dockerprovider", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @cap_host_chain=[[:docker, #<#<Class:0x000075e2c22966a0>:0x000075e2c227ab80>]], @cap_args=[#<Vagrant::Machine: default (VagrantPlugins::DockerProvider::Provider)>], @cap_caps={:virtualbox=>#<Vagrant::Registry:0x000075e2c1f77898 @items={:forwarded_ports=>#<Proc:0x000075e2c23a7ee0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:30>, :nic_mac_addresses=>#<Proc:0x000075e2c23a7eb8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:35>, :public_address=>#<Proc:0x000075e2c23a7e90 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:40>, :configure_disks=>#<Proc:0x000075e2c23a7e68 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:45>, :cleanup_disks=>#<Proc:0x000075e2c23a7e40 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:50>, :validate_disk_ext=>#<Proc:0x000075e2c23a7e18 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:55>, :default_disk_exts=>#<Proc:0x000075e2c23a7df0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:60>, :set_default_disk_ext=>#<Proc:0x000075e2c23a7dc8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:65>, :snapshot_list=>#<Proc:0x000075e2c23a7da0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/virtualbox/plugin.rb:70>}, @results_cache={}>, :hyperv=>#<Vagrant::Registry:0x000075e2c1f77848 @items={:public_address=>#<Proc:0x000075e2c23a4880 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:28>, :snapshot_list=>#<Proc:0x000075e2c23a4808 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:33>, :configure_disks=>#<Proc:0x000075e2c23a47e0 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:38>, :cleanup_disks=>#<Proc:0x000075e2c23a47b8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:43>, :validate_disk_ext=>#<Proc:0x000075e2c23a4790 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:48>, :default_disk_exts=>#<Proc:0x000075e2c23a4768 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:53>, :set_default_disk_ext=>#<Proc:0x000075e2c23a4740 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/hyperv/plugin.rb:58>}, @results_cache={}>, :docker=>#<Vagrant::Registry:0x000075e2c1f777f8 @items={:public_address=>#<Proc:0x000075e2c23a1108 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:63>, :proxy_machine=>#<Proc:0x000075e2c23a1040 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:68>, :has_communicator=>#<Proc:0x000075e2c23a0fc8 /opt/vagrant/embedded/gems/gems/vagrant-2.4.3/plugins/providers/docker/plugin.rb:73>}, @results_cache={}>}, @driver=#<VagrantPlugins::DockerProvider::Driver:0x000075e2c227a798 @logger=#<Log4r::Logger:0x000075e2c1f091b8 @fullname="vagrant::docker::driver", @outputters=[], @additive=true, @name="driver", @path="vagrant::docker", @parent=#<VagrantLogger:0x000075e2dd784e30 @fullname="vagrant", @outputters=[#<Log4r::StderrOutputter:0x000075e2ddb62f48 @name="stderr", @level=0, @formatter=#<Vagrant::Util::LoggingFormatter:0x000075e2ddb9e020 @formatter=#<Log4r::BasicFormatter:0x000075e2de2a2c68 @depth=7>>, @out=#<IO:<STDERR>>>], @additive=true, @name="vagrant", @path="", @parent=#<Log4r::RootLogger:0x000075e2ddba1590 @level=3, @outputters=[]>, @level=3, @trace=false>, @level=3, @trace=false>, @executor=#<VagrantPlugins::DockerProvider::Executor::Local:0x000075e2ddad7330>>>)
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO interface: Machine: provider-name [:docker, {:target=>"default"}]
+ INFO interface: Machine: state [:running, {:target=>"default"}]
+ INFO interface: Machine: state-human-short ["running", {:target=>"default"}]
+ INFO interface: Machine: state-human-long ["The container is created and running. You can stop it using\n`vagrant halt`, see logs with `vagrant docker-logs`, and\nkill/destroy it with `vagrant destroy`.", {:target=>"default"}]
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-a", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO subprocess: Starting process: ["/usr/bin/docker", "ps", "-q", "--no-trunc"]
+ INFO subprocess: Command not in installer, restoring original environment...
+ INFO interface: info: Current machine states:
+
+default                   running (docker)
+
+The container is created and running. You can stop it using
+`vagrant halt`, see logs with `vagrant docker-logs`, and
+kill/destroy it with `vagrant destroy`.
+Current machine states:
+
+default                   running (docker)
+
+The container is created and running. You can stop it using
+`vagrant halt`, see logs with `vagrant docker-logs`, and
+kill/destroy it with `vagrant destroy`.
+ INFO environment: Running hook: environment_unload
+ INFO runner: Running action: environment_unload #<Vagrant::Action::Builder:0x000075e2c22763a0>

@@ -1,0 +1,9 @@
+There are errors in the configuration of this machine. Please fix
+the following errors and try again:
+
+vm:
+* The following settings shouldn't exist: netwrok
+* The hostname set for the VM 'default' should only contain letters, numbers,
+hyphens or dots. It cannot start with a hyphen or dot.
+* The host path of the shared folder is missing: content
+

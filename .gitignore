@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vagrant runtime state
+.vagrant/
+.vagrant.d/
+
+# Private SSH credentials
+image/vagrant_lab_key
+vagrant_private_key
+private_key
+*.pem
+*.key
+first/ssh.cfg
+
+# Box archives contain lab SSH credentials
+*.box
+boxes/build-*/
+
+# Local secrets
+.env
+.env.*
+*.token
+credentials.json
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store

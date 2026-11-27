@@ -1,0 +1,6 @@
+========== VERIFY IDEMPOTENCE ==========
+app1                       : ok=8    changed=0    unreachable=0    failed=0    skipped=3    rescued=0    ignored=0   
+PASS: app1 idempotent
+app2                       : ok=8    changed=0    unreachable=0    failed=0    skipped=3    rescued=0    ignored=0   
+PASS: app2 idempotent
+PASS: Both nodes require zero changes
